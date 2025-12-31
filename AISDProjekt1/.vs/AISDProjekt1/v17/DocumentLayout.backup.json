@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krajes\\Desktop\\CPP\\AISDProjekt1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA3B6537-DB12-4E17-88AD-D761261D77BA}|AISDProjekt1\\AISDProjekt1.vcxproj|C:\\Users\\Krajes\\Desktop\\CPP\\AISDProjekt1\\AISDProjekt1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CA3B6537-DB12-4E17-88AD-D761261D77BA}|AISDProjekt1\\AISDProjekt1.vcxproj|solutionrelative:AISDProjekt1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Krajes\\Desktop\\CPP\\AISDProjekt1\\AISDProjekt1\\main.cpp",
+              "RelativeDocumentMoniker": "AISDProjekt1\\main.cpp",
+              "ToolTip": "C:\\Users\\Krajes\\Desktop\\CPP\\AISDProjekt1\\AISDProjekt1\\main.cpp",
+              "RelativeToolTip": "AISDProjekt1\\main.cpp",
+              "ViewState": "AgIAAJEDAAAAAAAAAAAAAEgCAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-02T13:48:39.267Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

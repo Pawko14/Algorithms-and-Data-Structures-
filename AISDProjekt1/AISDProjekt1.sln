@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AISDProjekt1", "AISDProjekt1\AISDProjekt1.vcxproj", "{CA3B6537-DB12-4E17-88AD-D761261D77BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Debug|x64.ActiveCfg = Debug|x64
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Debug|x64.Build.0 = Debug|x64
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Debug|x86.ActiveCfg = Debug|Win32
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Debug|x86.Build.0 = Debug|Win32
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Release|x64.ActiveCfg = Release|x64
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Release|x64.Build.0 = Release|x64
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Release|x86.ActiveCfg = Release|Win32
+		{CA3B6537-DB12-4E17-88AD-D761261D77BA}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE256FB9-4CFD-4481-95B8-CE878148C5A7}
+	EndGlobalSection
+EndGlobal
